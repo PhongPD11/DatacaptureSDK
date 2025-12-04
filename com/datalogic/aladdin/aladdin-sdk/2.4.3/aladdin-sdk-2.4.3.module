@@ -1,0 +1,180 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.datalogic.aladdin",
+    "module": "aladdin-sdk",
+    "version": "2.4.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "aladdin-sdk-2.4.3.aar",
+          "url": "aladdin-sdk-2.4.3.aar",
+          "size": 499783,
+          "sha512": "44ec4de47c5d2eae0e6e22bcae208f2b87ec3a692f23fc20a90bb99878ef39fb4390bd4d1880d1da93921742a9a83c3ae12fed2139103e3d7c2e0fea803fe233",
+          "sha256": "d73d3d7adc0ab107ac69a50ad95c4a37a407dc9421a99036a7593e21456867f6",
+          "sha1": "255475ac15b3358c4e00efc16b54ac7267a66f03",
+          "md5": "49f5ab5691f4ae389f02deb4f47f032b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.5.1"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-lang3",
+          "version": {
+            "requires": "3.16.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-process",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "androidx.work",
+          "module": "work-runtime-ktx",
+          "version": {
+            "requires": "2.9.1"
+          }
+        },
+        {
+          "group": "com.github.mik3y",
+          "module": "usb-serial-for-android",
+          "version": {
+            "requires": "3.4.3"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-compress",
+          "version": {
+            "requires": "1.26.1"
+          }
+        },
+        {
+          "group": "uk.org.okapibarcode",
+          "module": "okapibarcode",
+          "version": {
+            "requires": "0.5.2"
+          }
+        },
+        {
+          "group": "com.caverock",
+          "module": "androidsvg",
+          "version": {
+            "requires": "1.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "aladdin-sdk-2.4.3.aar",
+          "url": "aladdin-sdk-2.4.3.aar",
+          "size": 499783,
+          "sha512": "44ec4de47c5d2eae0e6e22bcae208f2b87ec3a692f23fc20a90bb99878ef39fb4390bd4d1880d1da93921742a9a83c3ae12fed2139103e3d7c2e0fea803fe233",
+          "sha256": "d73d3d7adc0ab107ac69a50ad95c4a37a407dc9421a99036a7593e21456867f6",
+          "sha1": "255475ac15b3358c4e00efc16b54ac7267a66f03",
+          "md5": "49f5ab5691f4ae389f02deb4f47f032b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "aladdin-sdk-2.4.3-sources.jar",
+          "url": "aladdin-sdk-2.4.3-sources.jar",
+          "size": 148687,
+          "sha512": "3f989f9d6a975ee4cc4a41477b041d4b00ac5c6a77ca6bb6b7efccd574f60e9898687bc7534ffe0c86ee9f00bcac02e0808456a8b2fb4e8cd3d14ee52f0aaa15",
+          "sha256": "c20fb5b7fd8091ef3e7e90821fb35e613dd6a6573cf957414cbff5c09840b697",
+          "sha1": "34525e88face1b960e3cfea8b43fb6c83b0afb4a",
+          "md5": "083575b917b0429fe0b0ea20743c8835"
+        }
+      ]
+    }
+  ]
+}
